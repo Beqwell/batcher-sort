@@ -1,0 +1,20 @@
+# stack build
+.stack-work/
+
+# ghc build files
+*.hi
+*.o
+
+# compiled exe
+*.exe
+
+# IDE configs
+.vscode/
+.idea/
+
+# system junk
+Thumbs.db
+.DS_Store
+
+# stack lock (local only)
+stack.yaml.lock
